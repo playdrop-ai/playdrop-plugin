@@ -35,5 +35,5 @@ may include source code, images, videos and optional game-server code. Public up
 private uploads are for testing. The plugin does not collect conversation transcripts itself.
 
 See the [PlayDrop privacy policy](https://www.playdrop.ai/legal/privacy) for service data handling and contact
-support@playdrop.ai for help or data requests. The bundled [PlayDrop icon](.claude-plugin/icon.png) is a
+support@playdrop.ai for help or data requests. The bundled [PlayDrop icon](assets/playdrop-icon-large.png) is a
 512×512 PNG.
