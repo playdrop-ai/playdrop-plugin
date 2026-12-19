@@ -1,6 +1,6 @@
 # Install PlayDrop AI
 
-Publish, update and share an HTML game from your AI agent. The public `playdrop` package contains one
+Make, test and share a browser game with your AI assistant. The public `playdrop` package contains one
 `playdrop-ai` skill and a connection to `https://mcp.playdrop.ai/mcp`. Sign in to PlayDrop through OAuth.
 The plugin does not install the PlayDrop CLI or the former collection of game-development skills.
 
@@ -12,10 +12,11 @@ Select one package per client. For local testing, use a generated development pa
 
 ### Codex
 
-Add the repository marketplace, then open the Plugins Directory and install PlayDrop from that marketplace:
+Add the repository marketplace, then install PlayDrop from the Plugins Directory or run the second command.
 
 ```sh
 codex plugin marketplace add playdrop-ai/playdrop-plugin
+codex plugin add playdrop@playdrop
 ```
 
 Then sign in to PlayDrop, which installing does not do: in the Codex app open Settings → MCP servers → PlayDrop →
@@ -27,7 +28,13 @@ See [OpenAI's marketplace guide](https://developers.openai.com/plugins/build/plu
 
 ### Claude Code
 
-Run inside Claude Code:
+In Claude Code 2.1.275 or later, run this command.
+
+```text
+/plugin install playdrop --marketplace playdrop-ai/playdrop-plugin
+```
+
+For an older version, run these two commands inside Claude Code.
 
 ```text
 /plugin marketplace add playdrop-ai/playdrop-plugin
@@ -109,7 +116,7 @@ No client secret or access token belongs in this repository or an install link.
 | Grok hosted chat | Plugins → Connectors → New Connector → Custom → Add Connector | Business/Enterprise admins provision connectors first |
 | Gemini web / mobile | On the web: Settings → Connected Apps → Custom apps → Add → MCP URL → OAuth | US personal account, age 18+, English, Keep Activity on |
 | Grok Bot | Personal custom MCP in Cursor dashboard → Grok Bot Your plugins → Authenticate | Cursor Pro or a linked eligible Grok subscription; Google sign-in alone is insufficient |
-| Muse | Existing MCP onboarding with HTTPS and OAuth PKCE | Private runtime and review remain unverified |
+| Meta Muse | In Settings → Connectors, choose PlayDrop if listed, connect and sign in | Meta’s publisher portal shows PlayDrop as approved. Availability varies by account. You can also create directly in [Studio](https://www.playdrop.ai/create). |
 
 [Add PlayDrop AI to Replit](https://replit.com/integrations?mcp=eyJkaXNwbGF5TmFtZSI6IlBsYXlEcm9wIEFJIiwiYmFzZVVybCI6Imh0dHBzOi8vbWNwLnBsYXlkcm9wLmFpL21jcCJ9)
 pre-fills the public name and endpoint; sign-in and confirmation remain in Replit.

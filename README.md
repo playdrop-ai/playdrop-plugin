@@ -3,34 +3,51 @@
 [![Release](https://img.shields.io/github/v/release/playdrop-ai/playdrop-plugin)](https://github.com/playdrop-ai/playdrop-plugin/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-Publish, test and share the browser games you build with your AI agent on [PlayDrop](https://www.playdrop.ai).
-Want PlayDrop to build and maintain the game for you instead? Start with [PlayDrop Cloud](https://www.playdrop.ai/create).
+Make a browser game with your AI assistant and give it a playable link on PlayDrop. To make a game
+on the website, open [Studio](https://www.playdrop.ai/create). To play, [browse games](https://www.playdrop.ai/apps/game).
+Both work without this plugin.
+
+## From a game idea to a link
+
+1. Ask your assistant “Make a racing game I can play on my phone. Let me steer by tapping left or right.”
+2. To try it yourself, ask “Upload it privately to PlayDrop and give me the test link.” Open it on a phone or
+   computer signed in to the same account. A private draft leaves your live game alone.
+3. To share it, ask “Publish that version as unlisted and give me the link.” Anyone with the link can play.
+   Choose public if you also want people to find it on PlayDrop. Updates keep the same game link.
+
+You can also ask to publish a finished game directly. A private test is optional.
 
 The plugin adds one skill, `playdrop-ai`, and a connection to PlayDrop's remote MCP server at
-`https://mcp.playdrop.ai/mcp`. Sign in to your PlayDrop account through OAuth; there is no CLI or package to install.
+`https://mcp.playdrop.ai/mcp`. Sign in to PlayDrop when prompted. No PlayDrop CLI is needed.
 
 The public PlayDrop CLI and legacy CLI-based skills are retired. Publish games through the
 [PlayDrop connector](https://www.playdrop.ai/create/connectors).
 
 ## Install
 
-- **Claude Code:** `/plugin marketplace add playdrop-ai/playdrop-plugin`, then `/plugin install playdrop@playdrop`.
+- **Claude Code** (2.1.275+) runs `/plugin install playdrop --marketplace playdrop-ai/playdrop-plugin`.
+  On older versions run `/plugin marketplace add playdrop-ai/playdrop-plugin`, then `/plugin install playdrop@playdrop`.
   Sign in with `/mcp` → `plugin:playdrop:playdrop` → Authenticate, then run `/playdrop:publish` in your game project.
-- **Codex:** `codex plugin marketplace add playdrop-ai/playdrop-plugin`, then install PlayDrop from the Plugins Directory.
+- **Codex** uses `codex plugin marketplace add playdrop-ai/playdrop-plugin`, then `codex plugin add playdrop@playdrop`.
+  You can also install PlayDrop from the Plugins Directory after adding the marketplace.
 - **Grok Build:** `grok plugin install 'playdrop-ai/playdrop-plugin#variants/grok/playdrop' --trust`.
 - **Antigravity:** clone this repository, then `agy plugin install ./playdrop-plugin/variants/antigravity/playdrop`.
 - **Replit:** [add PlayDrop to Replit](https://replit.com/integrations?mcp=eyJkaXNwbGF5TmFtZSI6IlBsYXlEcm9wIEFJIiwiYmFzZVVybCI6Imh0dHBzOi8vbWNwLnBsYXlkcm9wLmFpL21jcCJ9).
 - **Gemini web, iOS and Android:** add a custom app on [Gemini web](https://gemini.google.com), then use the same
   Google account on mobile. Requires an eligible personal US account, age 18+, English and Keep Activity enabled.
   See the [Gemini guide](https://www.playdrop.ai/create/connectors/gemini); consumer runtime validation is pending.
-- **ChatGPT, Claude, Lovable, Grok and other MCP clients:** add a custom connector with the URL
-  `https://mcp.playdrop.ai/mcp` and OAuth.
+- **ChatGPT and Claude** have a [ChatGPT plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ac1864f175481919d6b35b31fec47f8)
+  and a [Claude connector](https://claude.ai/directory/playdrop).
+- **Meta Muse** can connect through [Settings → Connectors](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/) where PlayDrop is available.
+- **Grok Bot** uses the [Grok Bot connector setup](https://www.playdrop.ai/create/connectors/grok-bot).
+- **Other compatible MCP clients** can connect to `https://mcp.playdrop.ai/mcp` with OAuth.
 
 [PlayDrop Connector](https://www.playdrop.ai/create/connectors) has a step-by-step guide for each platform:
 
 - Agents with plugins: [Codex](https://www.playdrop.ai/create/connectors/codex),
   [Claude Code](https://www.playdrop.ai/create/connectors/claude-code),
-  [Antigravity](https://www.playdrop.ai/create/connectors/antigravity).
+  [Antigravity](https://www.playdrop.ai/create/connectors/antigravity),
+  [Grok Build](https://www.playdrop.ai/create/connectors/grok-build).
 - Hosted assistants: [ChatGPT](https://www.playdrop.ai/create/connectors/chatgpt),
   [Claude](https://www.playdrop.ai/create/connectors/claude), [Lovable](https://www.playdrop.ai/create/connectors/lovable),
   [Replit](https://www.playdrop.ai/create/connectors/replit), [Grok](https://www.playdrop.ai/create/connectors/grok),

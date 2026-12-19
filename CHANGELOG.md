@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.3 — 2026-12-18
+
+- Start with a new game idea, test a private build on another device or share an unlisted link with friends.
+- The shared skill distinguishes a website recommendation from creating in chat. It keeps local work local
+  and explains when to publish directly or release a tested version.
+- The Antigravity package now includes a version, icon and sample prompts.
+
 ## 1.1.2 — 2026-11-12
 
 - Two ways to upload, with the preferred one named: a package (folder, ZIP or `.play`) whenever your agent can pass

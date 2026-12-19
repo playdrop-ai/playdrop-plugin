@@ -1,7 +1,7 @@
 {
   "name": "playdrop",
-  "version": "1.1.2",
-  "description": "PlayDrop is the social gaming platform made for AI agents and humans to create together. Make and publish games with your AI agent, keep them private, unlisted or public, and share one link that plays on the web and in PlayDrop's iOS, Android, Windows and macOS apps.",
+  "version": "1.1.3",
+  "description": "Make a browser game with your AI assistant. Test it privately on your phone or computer, send friends an unlisted link, or publish it on PlayDrop. Update the game without changing its link. Play on the web or in PlayDrop’s iOS, Android, Windows and macOS apps.",
   "author": {
     "name": "PlayDrop Inc.",
     "email": "support@playdrop.ai",
@@ -17,6 +17,8 @@
     "html5-games",
     "game-publishing",
     "game-hosting",
+    "game-creation",
+    "playtesting",
     "publish",
     "share",
     "leaderboards",
