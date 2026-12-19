@@ -26,6 +26,6 @@
     "mcp"
   ],
   "displayName": "PlayDrop",
-  "icon": "./assets/playdrop-icon-large.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.playdrop.ai/legal/privacy"
 }

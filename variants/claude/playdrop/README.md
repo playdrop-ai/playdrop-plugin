@@ -3,14 +3,6 @@
 Make a browser game with Claude Code, test it on your phone and share a PlayDrop link with friends. This plugin adds the
 `playdrop-ai` skill and a connection to PlayDrop's remote MCP server.
 
-In Claude Code 2.1.275 or later, install with one command.
-
-```text
-/plugin install playdrop --marketplace playdrop-ai/playdrop-plugin
-```
-
-On older versions run `/plugin marketplace add playdrop-ai/playdrop-plugin`, then `/plugin install playdrop@playdrop`.
-
 Run `/mcp`, select `plugin:playdrop:playdrop` and choose Authenticate to sign in to your PlayDrop account.
 Use `/playdrop:publish private` for a private test, or ask Claude Code for a public or unlisted link.
 
@@ -43,5 +35,5 @@ may include source code, images, videos and optional game-server code. Public up
 private uploads are for testing. The plugin does not collect conversation transcripts itself.
 
 See the [PlayDrop privacy policy](https://www.playdrop.ai/legal/privacy) for service data handling and contact
-support@playdrop.ai for help or data requests. The bundled [PlayDrop icon](assets/playdrop-icon-large.png) is a
+support@playdrop.ai for help or data requests. The bundled [PlayDrop icon](.claude-plugin/icon.png) is a
 512×512 PNG.
